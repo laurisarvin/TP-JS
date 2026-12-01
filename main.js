@@ -2,6 +2,8 @@
 
 import { vehicules } from "./vehicules.js";
 
+console.log("=====Garage de lyon=====");
+
 console.log(vehicules);
 
 // ===== Partie 1 · Afficher un véhicule =====
