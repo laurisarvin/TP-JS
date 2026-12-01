@@ -2,6 +2,8 @@
 
 import { vehicules } from "./vehicules.js";
 
+console.log("=====Garage de lyon=====");
+
 console.log(vehicules);
 
 console.log("====Garage du Rhône ====");
