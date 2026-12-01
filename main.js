@@ -6,7 +6,7 @@ console.log(vehicules);
 
 // ===== Partie 1 · Afficher un véhicule =====
 
-//1
+//1.1
 const premier = vehicules[0] ;
 console.log(`${premier.marque} ${premier.modele} ${premier.annee} . ${premier.prix}€`);
 
