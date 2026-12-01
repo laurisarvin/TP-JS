@@ -1,2 +1,3 @@
-## Commandes pour lancer le projet
+## Commandes necessaires pour lancer le projet
 ` node main.js`
+
