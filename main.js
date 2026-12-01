@@ -2,11 +2,11 @@
 
 import { vehicules } from "./vehicules.js";
 
-console.log("=====Garage de lyon=====");
+console.log("=== Garage de lyon ====");
 
 console.log(vehicules);
 
-console.log("====Garage du Rhône ====");
+console.log("==== Garage du Rhône ====");
 
 // ===== Partie 1 · Afficher un véhicule =====
 
